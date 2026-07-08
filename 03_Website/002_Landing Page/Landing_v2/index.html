@@ -3,58 +3,120 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AeroClinic</title>
+  <title>AeroClinic – RC repülőgép klinika</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="page">
+  <div class="boot-screen">
+    <div class="boot-panel">
+      <div class="boot-title">AeroClinic</div>
+      <div class="boot-subtitle">Aircraft Diagnostic System</div>
+      <div class="boot-line"><span>Checking control surfaces</span><b></b></div>
+      <div class="boot-line"><span>Checking ESC</span><b></b></div>
+      <div class="boot-line"><span>Checking receiver link</span><b></b></div>
+      <div class="boot-line"><span>Loading workshop environment</span><b></b></div>
+    </div>
+  </div>
+
+  <main class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#">
+        <div class="brand-mark"><span></span></div>
+        <div class="brand-text">
+          <div><span>Aero</span>Clinic</div>
+          <small>RC REPÜLŐGÉP-KLINIKA</small>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a class="active" href="#">Főoldal</a>
+        <a href="#services">Szolgáltatások</a>
+        <a href="#shop">Webshop</a>
+        <a href="#howto">How To</a>
+        <a href="#about">Rólunk</a>
+        <a href="#contact">Kapcsolat</a>
+      </nav>
+
+      <div class="account">
+        <a class="login" href="#">Bejelentkezés</a>
+        <a class="register" href="#">Regisztráció</a>
+      </div>
+    </header>
 
     <section class="hero">
-      <div class="logo">
-        <span class="aero">Aer<span class="prop">o</span></span><span class="clinic">Clinic</span><sup>®</sup>
+      <div class="hud-ring"></div>
+
+      <div class="hero-copy">
+        <h1>Egy zuhanás<br><span>nem a történet vége.</span></h1>
+        <div class="accent-line"></div>
+        <p>Szakszerű javítás, dokumentált munka, újabb biztonságos felszállások.</p>
+
+        <div class="values">
+          <div><i>◇</i><strong>Szakértelem</strong><small>Precíz munka</small></div>
+          <div><i>✺</i><strong>Minőség</strong><small>Megbízható eredmények</small></div>
+          <div><i>◷</i><strong>Gyorsaság</strong><small>Határidőre, megbízhatóan</small></div>
+          <div><i>♡</i><strong>Szenvedély</strong><small>Modellezőknek, modellezőktől</small></div>
+        </div>
+
+        <a class="main-cta" href="#services">Diagnózist kérek →</a>
       </div>
 
-      <div class="subtitle">RC REPÜLŐGÉP KLINIKA</div>
-
-      <h1>Egy zuhanás nem a történet vége.</h1>
-
-      <section class="services">
-        <div class="card">
-          <div class="icon">⌕</div>
-          <span>DIAGNOSZTIKA</span>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="blueprint-plane">
+          <svg viewBox="0 0 900 430">
+            <g fill="none" stroke="rgba(226,246,255,.88)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M180 230 C270 190, 430 190, 720 225" />
+              <path d="M220 205 L690 110 L790 145 L405 245 Z" />
+              <path d="M230 254 L690 330 L800 292 L410 232 Z" />
+              <path d="M410 210 C465 170, 545 168, 602 204" />
+              <path d="M395 250 C475 296, 568 300, 650 248" />
+              <path d="M520 175 L545 75 L578 174" />
+              <path d="M660 220 L785 190 L810 215 L675 250" />
+              <circle cx="205" cy="229" r="45" /><circle cx="205" cy="229" r="17" />
+              <path d="M158 228 L75 190 M158 228 L72 265" />
+              <path d="M330 205 L330 255 M395 198 L395 267 M465 188 L465 278 M540 178 L540 288 M615 193 L615 273" />
+              <path d="M720 118 L780 80 M730 325 L795 365 M545 75 L545 25" opacity=".55"/>
+            </g>
+          </svg>
         </div>
 
-        <div class="card">
-          <div class="icon">⚒</div>
-          <span>JAVÍTÁS</span>
+        <div class="toggle-sketch">
+          <div class="toggle-label en">EN</div>
+          <div class="toggle"><span></span></div>
+          <div class="toggle-label hu">HU</div>
         </div>
 
-        <div class="card">
-          <div class="icon">↺</div>
-          <span>HELYREÁLLÍTÁS</span>
+        <div class="model-plane">
+          <div class="fuselage"></div>
+          <div class="canopy"></div>
+          <div class="wing"></div>
+          <div class="tail"></div>
+          <div class="propeller"></div>
+          <div class="wheel w1"></div>
+          <div class="wheel w2"></div>
+          <div class="glow"></div>
         </div>
-
-        <div class="card">
-          <div class="icon">✈</div>
-          <span>BEREPÜLÉS</span>
-        </div>
-
-        <div class="card">
-          <div class="icon">▰</div>
-          <span>MODELL ÉPÍTÉS</span>
-        </div>
-
-        <div class="card">
-          <div class="icon">⌁</div>
-          <span>MY FIRST PLANE</span>
-        </div>
-      </section>
-
-      <footer>
-        Oldal fejlesztés alatt! Hamarosan érkezünk!
-      </footer>
+      </div>
     </section>
 
+    <section id="services" class="service-grid">
+      <article class="service-card cyan"><div class="service-icon">⌕</div><h2>Diagnosztika</h2><p>Hiba feltárás és állapotfelmérés.</p><a href="#">Tovább →</a></article>
+      <article class="service-card blue"><div class="service-icon">⚒</div><h2>Javítás</h2><p>Minőségi javítás eredeti formára.</p><a href="#">Tovább →</a></article>
+      <article class="service-card green"><div class="service-icon">▨</div><h2>Helyreállítás</h2><p>Sérült modellek teljes felújítása.</p><a href="#">Tovább →</a></article>
+      <article class="service-card blue"><div class="service-icon">✈</div><h2>Berepülés</h2><p>Beállítás és tesztrepülés.</p><a href="#">Tovább →</a></article>
+      <article class="service-card purple"><div class="service-icon">▧</div><h2>Modell építés</h2><p>Egyedi építés az igényeid szerint.</p><a href="#">Tovább →</a></article>
+      <article class="service-card cyan"><div class="service-icon">✈</div><h2>My First Plane</h2><p>Az első repülőgéped velünk kezdődik.</p><a href="#">Tovább →</a></article>
+      <article id="shop" class="service-card orange"><div class="service-icon">🛒</div><h2>Webshop</h2><p>Alkatrészek, KIT, PNP, ARF készletek.</p><a href="#">Tovább →</a></article>
+      <article id="howto" class="service-card yellow"><div class="service-icon">▱</div><h2>How To</h2><p>Tutorialok, tippek és útmutatók.</p><a href="#">Tovább →</a></article>
+    </section>
+
+    <section class="info-panels">
+      <article id="about" class="panel why"><h3>Miért az AeroClinic?</h3><ul><li>Több éves modellezői tapasztalat</li><li>Prémium minőségű alkatrészek</li><li>Garancia a javításokra</li><li>Személyre szabott megoldások</li></ul></article>
+      <article class="panel process"><h3>Hogyan működik?</h3><div class="steps"><div><b>1</b><span>Beküldöd</span></div><div><b>2</b><span>Diagnosztika</span></div><div><b>3</b><span>Javítjuk</span></div><div><b>4</b><span>Berepüljük</span></div><div><b>5</b><span>Visszakapod</span></div></div></article>
+      <article class="panel tracking"><h3>Kövesd nyomon javításod</h3><p>Saját fiókodban valós időben láthatod a folyamatot.</p><a class="cta" href="#">Fiók létrehozása →</a></article>
+    </section>
+
+    <footer id="contact" class="footer"><div>▣ Biztonságos csomagolás</div><div>▧ Országos szállítás</div><div>✉ info@aeroclinic.hu</div><div>☎ +36 30 123 4567</div></footer>
   </main>
 </body>
 </html>
